@@ -1,4 +1,5 @@
 **Morning**
+
 The first thing we did is spend 15 minutes brainstorming ideas for our final project within our given category of Food and Dining. We wrote down the existing ideas from Friday's group brainstorm and brainstormed further from these to generate some new ideas too. We then individually ranked each idea with points and chose the idea with the highest amount of points, which was the meal plan project: you input ingredients and a recipe is generated with a meal plan and a shopping list. 
 
 We had a discussion with Katerina and Mike who advised us to think of two things:
@@ -15,9 +16,11 @@ https://docs.google.com/document/d/1Ge0sPdT-8isoHLokZ-WgYml4eiZ7z1i0TRy9NPZFyhU/
 We decided on our MVP. The problem that we want our app to fix is the problem of food waste. Therefore our MVP is as follows:
 
 **MVP**
+
 User can input current fridge ingredients and app returns a number of recipes that the fridge ingredients match (ordered from highest match to lowest match).
 
 **Features**
+
 After our MVP is achieved, we will look to add the following features:
 
 MVP:
@@ -39,6 +42,7 @@ When deciding our tech stack, the first thing we considered is whether we wanted
 After 45 minutes of research, everyone agreed that a mobile app would match our app the best and make the most sense for a user. We did some more research on the best technologies and decided on the following tech stack: 
 
 **Tech Stack**
+
 IDE: Xcode
 Language: Swift
 UI: Swift
