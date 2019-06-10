@@ -44,13 +44,21 @@ After 45 minutes of research, everyone agreed that a mobile app would match our 
 **Tech Stack**
 
 IDE: Xcode
+
 Language: Swift
+
 UI: Swift
+
 DB: SQLite and a recipe API
+
 Tests: Xctest / Quick + Nimble
+
 CI: Travis / Jenkins
+
 CD: Fastlane
+
 Linter: SwiftLift
+
 Coverage: Xctest
 
 We will meet at 9:30am tomorrow for our first stand up. 
