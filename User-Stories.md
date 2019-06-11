@@ -1,8 +1,4 @@
 
-User Stories
-***
-
-
 MVP
 ***
 
@@ -27,11 +23,8 @@ As a user
 So I can use more of my ingredients 
 I would like to see the recipes as a list ordered by percentage match with current ingredients
 
-Reach Features
+Reach Features - Round 1
 ***
-
-
-Round 1
 As a user 
 So that I can sustain my data 
 I need an account 
@@ -43,9 +36,9 @@ As a user
 So that I can access my data only 
 I need to be able to log in  
 
+
 Round 2
 ***
-
 As a user 
 So that I can easily add an ingredient 
 I would like to scan the product barcode 
@@ -56,7 +49,6 @@ I would like to generate a shopping list
 
 Round 3
 ***
-
 As a user 
 So that I can save what I like
 I would like to choose favourites 
@@ -67,7 +59,6 @@ I would like to be shown the nearby foodbanks
 
 Round 4
 ***
-
 As a user
 So I have can specific meals
 I need to enter dietary requirements 
