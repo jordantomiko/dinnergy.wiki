@@ -13,7 +13,7 @@ Plan:
 
  
 
-![StandUp](![Image from iOS](https://user-images.githubusercontent.com/47269063/59461755-08d54800-8e1a-11e9-8b4c-56b4a2723d08.jpg))
+![StandUp](https://user-images.githubusercontent.com/47269063/59461755-08d54800-8e1a-11e9-8b4c-56b4a2723d08.jpg)
 
 
 Merge ( via code review): 
