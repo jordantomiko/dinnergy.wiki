@@ -23,5 +23,5 @@ Merge ( via code review):
 
 ## Retro:
 
-![Retro](![20190613_171822](https://user-images.githubusercontent.com/47269063/59462543-d9273f80-8e1b-11e9-971e-ea7e7eaf4617.jpg))
+![Retro](![20190613_171822](https://user-images.githubusercontent.com/47269063/59462644-1b508100-8e1c-11e9-9220-5046c8317194.jpg))
 
