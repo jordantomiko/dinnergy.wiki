@@ -12,9 +12,9 @@
 * Shopping list edit and delete functions
 * Ingredients edit function 
 * Styling essentials:
-- constraints 
-- Dynamic fields
-- Design 
+1. Constraints 
+1. Dynamic fields
+1. Design 
 
 ### PM
 * presentation 2-3:30
